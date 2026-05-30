@@ -45,7 +45,7 @@ Speak naturally and get instant translated text with fast and accurate AI-powere
 ## 🌐 Live Demo
 
 🔗 Live Application:
-https://huggingface.co/spaces/Saliabcd123/RealTime_audio/tree/main
+https://huggingface.co/spaces/Saliabcd123/RealTime_audio
 
 ---
 
