@@ -1,0 +1,6 @@
+gradio==6.14.0
+numpy
+soundfile
+faster-whisper
+deep-translator
+huggingface-hub
